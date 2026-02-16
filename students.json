@@ -1,0 +1,23 @@
+[
+    {
+        "studentID": 101,
+        "DOB": "2002-05-14",
+        "standard": "10",
+        "skills": "java",
+        "age": 23
+    },
+    {
+        "studentID": 102,
+        "DOB": "2001-09-22",
+        "standard": "11",
+        "skills": "Java, Spring",
+        "age": 24
+    },
+    {
+        "studentID": 103,
+        "DOB": "2003-01-10",
+        "standard": "11",
+        "skills": "Python, ML",
+        "age": 23
+    }
+]
